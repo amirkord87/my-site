@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ماشین حساب | نمونه‌کار</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e1b4b);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .back-link {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            color: #94a3b8;
+            text-decoration: none;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 8px 18px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9em;
+            z-index: 99;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            color: white;
+            border-color: #818cf8;
+        }
+
+        .calc {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 30px;
+            padding: 30px 25px;
+            width: 360px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+        }
+
+        .display {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .display input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 2.5em;
+            text-align: left;
+            font-family: monospace;
+            outline: none;
+            direction: ltr;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .buttons button {
+            padding: 18px;
+            font-size: 1.3em;
+            border: none;
+            border-radius: 16px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-weight: bold;
+            font-family: inherit;
+        }
+
+        .num {
+            background: rgba(255, 255, 255, 0.06);
+            color: white;
+        }
+
+        .num:hover {
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .operator {
+            background: rgba(129, 140, 248, 0.25);
+            color: #a5b4fc;
+        }
+
+        .operator:hover {
+            background: rgba(129, 140, 248, 0.4);
+        }
+
+        .equal {
+            background: linear-gradient(135deg, #818cf8, #c084fc);
+            color: white;
+            grid-column: span 2;
+        }
+
+        .equal:hover {
+            opacity: 0.9;
+        }
+
+        .clear {
+            background: rgba(239, 68, 68, 0.25);
+            color: #fca5a5;
+            grid-column: span 2;
+        }
+
+        .clear:hover {
+            background: rgba(239, 68, 68, 0.4);
+        }
+
+        .zero {
+            grid-column: span 2;
+        }
+
+        button:active {
+            transform: scale(0.94);
+        }
+
+        @media (max-width: 400px) {
+            .calc {
+                width: 95%;
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="../../index.html" class="back-link">← بازگشت به سایت اصلی</a>
+
+    <div class="calc">
+        <div class="display">
+            <input type="text" id="display" value="0" readonly>
+        </div>
+        <div class="buttons">
+            <button class="clear" onclick="clearAll()">C</button>
+            <button class="operator" onclick="appendValue('/')">/</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+
+            <button class="num" onclick="appendValue('7')">۷</button>
+            <button class="num" onclick="appendValue('8')">۸</button>
+            <button class="num" onclick="appendValue('9')">۹</button>
+            <button class="operator" onclick="appendValue('-')">-</button>
+
+            <button class="num" onclick="appendValue('4')">۴</button>
+            <button class="num" onclick="appendValue('5')">۵</button>
+            <button class="num" onclick="appendValue('6')">۶</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <button class="num" onclick="appendValue('1')">۱</button>
+            <button class="num" onclick="appendValue('2')">۲</button>
+            <button class="num" onclick="appendValue('3')">۳</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+            <button class="num zero" onclick="appendValue('0')">۰</button>
+            <button class="num" onclick="appendValue('.')">.</button>
+        </div>
+    </div>
+
+    <script>
+        let cur = "0";
+        const d = document.getElementById("display");
+        function up() { d.value = cur; }
+        function appendValue(v) {
+            if (cur === "0" && v !== ".") cur = v; else cur += v;
+            up();
+        }
+        function clearAll() { cur = "0"; up(); }
+        function calculate() {
+            try {
+                let r = eval(cur.replace(/×/g, "*"));
+                cur = (r === Infinity || isNaN(r)) ? "خطا" : String(r);
+            } catch { cur = "خطا"; }
+            up();
+        }
+    </script>
+</body>
+
+</html>

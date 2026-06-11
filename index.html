@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امیر | طراح وب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ذرات پس‌زمینه -->
+    <div id="particles"></div>
+
+    <!-- ناوبری -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">&lt;امیر/&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#home">خانه</a></li>
+                <li><a href="#about">درباره</a></li>
+                <li><a href="#skills">مهارت‌ها</a></li>
+                <li><a href="#works">کارها</a></li>
+                <li><a href="#contact">تماس</a></li>
+            </ul>
+            <button class="dark-toggle" id="darkToggle">🌙</button>
+        </div>
+    </nav>
+
+    <!-- هدر اصلی -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <div class="avatar-container">
+                <div class="avatar">AMIR</div>
+                <div class="status-dot"></div>
+            </div>
+            <p class="greeting">👋 سلام، من</p>
+            <h1 class="name">امیر هستم</h1>
+            <div class="typing-container">
+                <span class="static-text">من یک</span>
+                <span class="dynamic-text" id="typing"></span>
+            </div>
+            <p class="bio">وب‌سایت‌های مدرن، سریع و واکنش‌گرا طراحی می‌کنم.<br>آمادهٔ همکاری و انجام پروژهٔ شما هستم.
+            </p>
+            <div class="hero-buttons">
+                <a href="#works" class="btn btn-primary">مشاهده نمونه‌کارها</a>
+                <a href="#contact" class="btn btn-outline">تماس با من</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- درباره من -->
+    <section id="about" class="section">
+        <div class="container">
+            <span class="section-tag">درباره من</span>
+            <h2 class="section-title">چه کسی پشت این کدهاست؟</h2>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon">🎯</div>
+                    <h3>هدف</h3>
+                    <p>کمک به کسب‌وکارها برای حضور حرفه‌ای در دنیای آنلاین</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">💡</div>
+                    <h3>تخصص</h3>
+                    <p>طراحی رابط کاربری زیبا و توسعهٔ Front-end استاندارد</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">🚀</div>
+                    <h3>چشم‌انداز</h3>
+                    <p>تبدیل شدن به یک توسعه‌دهندهٔ Full-Stack حرفه‌ای</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- مهارت‌ها -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <span class="section-tag">مهارت‌ها</span>
+            <h2 class="section-title">چه چیزهایی بلدم؟</h2>
+            <div class="skills-bars">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>⚡ HTML5</span>
+                        <span>۸۵٪</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width:85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>🎨 CSS3</span>
+                        <span>۸۰٪</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width:80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>🧠 JavaScript</span>
+                        <span>۵۵٪</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width:55%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>🐘 PHP</span>
+                        <span>۵۰٪</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width:50%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- نمونه‌کارها -->
+    <section id="works" class="section">
+        <div class="container">
+            <span class="section-tag">نمونه‌کارها</span>
+            <h2 class="section-title">آخرین پروژه‌های من</h2>
+            <div class="works-grid">
+                <a href="projects/headphone/" class="work-card glass-card">
+                    <div class="work-image">🎧</div>
+                    <div class="work-info">
+                        <h3>لندینگ پیج هدفون</h3>
+                        <p>صفحه فرود فروشگاهی</p>
+                    </div>
+                </a>
+                <a href="projects/calculator/" class="work-card glass-card">
+                    <div class="work-image">🧮</div>
+                    <div class="work-info">
+                        <h3>ماشین حساب</h3>
+                        <p>محاسبات با JavaScript</p>
+                    </div>
+                </a>
+                <a href="projects/blog/" class="work-card glass-card">
+                    <div class="work-image">📝</div>
+                    <div class="work-info">
+                        <h3>قالب وبلاگ</h3>
+                        <p>طراحی تمیز و خوانا</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- تماس با من -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <span class="section-tag">تماس</span>
+            <h2 class="section-title">از چه راهی باهات در ارتباط باشم؟</h2>
+            <div class="contact-grid">
+                <a href="mailto:offamir21@gmail.com" class="contact-card glass-card">
+                    <span class="contact-icon">📧</span>
+                    <span class="contact-title">ایمیل</span>
+                </a>
+                <a href="https://t.me/amir_programer19" class="contact-card glass-card">
+                    <span class="contact-icon">✈️</span>
+                    <span class="contact-title">تلگرام</span>
+                </a>
+                <a href="https://wa.me/+989185066218" class="contact-card glass-card">
+                    <span class="contact-icon">💬</span>
+                    <span class="contact-title">واتساپ</span>
+                </a>
+                <a href="https://instagram.com/amir_programer19" class="contact-card glass-card">
+                    <span class="contact-icon">📸</span>
+                    <span class="contact-title">اینستاگرام</span>
+                </a>
+                <a href="https://rubika.ir/Amirprogram9494" class="contact-card glass-card">
+                    <span class="contact-icon">🟥</span>
+                    <span class="contact-title">روبیکا</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer>
+        <p>© ۲۰۲۶ امیر — ساخته‌شده با ❤️</p>
+    </footer>
+
+    <!-- دکمه بازگشت -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

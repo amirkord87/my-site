@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قالب وبلاگ | نمونه‌کار</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.9;
+        }
+
+        .back-link {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 99;
+            color: #64748b;
+            text-decoration: none;
+            background: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+            font-size: 0.9em;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            color: #2563eb;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 30px;
+            background: linear-gradient(135deg, #1e293b, #334155);
+            color: white;
+            border-radius: 0 0 30px 30px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        .posts {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .post {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            transition: 0.3s;
+        }
+
+        .post:hover {
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .post-meta {
+            color: #64748b;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .post h2 {
+            font-size: 1.6em;
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        .post p {
+            color: #475569;
+        }
+
+        .post .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .post .read-more:hover {
+            color: #1d4ed8;
+        }
+
+        .tags {
+            display: flex;
+            gap: 8px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #e2e8f0;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            color: #475569;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #94a3b8;
+            margin-top: 40px;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="../../index.html" class="back-link">← بازگشت به سایت اصلی</a>
+
+    <header>
+        <h1>📝 وبلاگ من</h1>
+        <p>مقالات آموزشی طراحی و توسعه وب</p>
+    </header>
+
+    <div class="container">
+        <div class="posts">
+            <div class="post">
+                <div class="post-meta">
+                    <span>📅 ۲۰ خرداد ۱۴۰۵</span>
+                    <span>⏱️ ۸ دقیقه</span>
+                </div>
+                <h2>آموزش Flexbox در CSS — راهنمای کامل</h2>
+                <p>Flexbox یکی از قدرتمندترین ابزارهای CSS برای چیدمان صفحات وب است. در این مقاله از صفر تا صد Flexbox
+                    را یاد می‌گیرید.</p>
+                <div class="tags">
+                    <span class="tag">CSS</span>
+                    <span class="tag">Flexbox</span>
+                    <span class="tag">آموزشی</span>
+                </div>
+                <a href="#" class="read-more">ادامه مطلب ←</a>
+            </div>
+
+            <div class="post">
+                <div class="post-meta">
+                    <span>📅 ۱۵ خرداد ۱۴۰۵</span>
+                    <span>⏱️ ۶ دقیقه</span>
+                </div>
+                <h2>۵ ترفند طلایی JavaScript که باید بدانید</h2>
+                <p>در این مقاله ۵ ترفند کاربردی JavaScript را بررسی می‌کنیم که کدنویسی شما را سریع‌تر و حرفه‌ای‌تر
+                    می‌کند.</p>
+                <div class="tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">ترفند</span>
+                </div>
+                <a href="#" class="read-more">ادامه مطلب ←</a>
+            </div>
+
+            <div class="post">
+                <div class="post-meta">
+                    <span>📅 ۱۰ خرداد ۱۴۰۵</span>
+                    <span>⏱️ ۱۰ دقیقه</span>
+                </div>
+                <h2>چطور یک سایت واکنش‌گرا طراحی کنیم؟</h2>
+                <p>واکنش‌گرایی (Responsive Design) یکی از ضروریات هر وب‌سایت مدرن است. در این مقاله اصول آن را
+                    گام‌به‌گام یاد می‌گیرید.</p>
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">واکنش‌گرا</span>
+                </div>
+                <a href="#" class="read-more">ادامه مطلب ←</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© ۲۰۲۶ — ساخته‌شده با ❤️</p>
+    </footer>
+</body>
+
+</html>
